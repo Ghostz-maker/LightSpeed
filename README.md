@@ -12,3 +12,6 @@ Overview of the Project
 #### 2. CSS → Styling the elements.
 #### 3. JavaScript → Controls the logic, animation, and event handling.
 #### 4. DOM Manipulation → Updates UI dynamically based on user interaction.
+
+
+##### Author: Ghostz-maker
